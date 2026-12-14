@@ -39,7 +39,7 @@ Star schema: a Sales fact table connected to Customers, Products, and Date dimen
 Power BI Desktop, Power Query (M), DAX
 
 ## Data source
-[Superstore Dataset on Kaggle](PASTE-THE-KAGGLE-LINK-HERE)
+[Superstore Dataset on Kaggle]([PASTE-THE-KAGGLE-LINK-HERE](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final))
 
 ## How to open
 Download `Sales Performance Dashboard.pbix` and open it in Power BI Desktop (Windows).
