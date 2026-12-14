@@ -28,7 +28,12 @@ Star schema: a Sales fact table connected to Customers, Products, and Date dimen
 5. Designed 2 report pages with slicers and cross-filtering.
 
 ## Key insights
-- (Add 3 to 4 findings from your dashboard.)
+- **Sales grew from 2014 to 2017.** Total sales reached about $2.30M and profit about $286K, a 12.5% margin. Sales dipped slightly in 2015 ($470K vs. $484K), then grew to $609K in 2016 and $733K in 2017.
+- **Strong seasonality.** Sales rise sharply in the last quarter, with November the peak, so inventory and marketing should be planned around Q4.
+- **Technology leads in sales and profit.** Furniture has similar sales to Office Supplies but a much lower profit, which points to a margin problem.
+- **Three sub-categories lose money:** Tables, Bookcases, and Supplies. Tables lose the most, and they carry an average discount of roughly 25%.
+- **Some states lose money despite decent sales.** Texas, Ohio, Pennsylvania, and Illinois are the weakest, and Colorado and Arizona also show losses. Discounting and product mix in those states are worth reviewing.
+- **Discounts don't hurt every product equally.** Tables are heavily discounted and lose money. Binders are also heavily discounted but stay profitable, so discounts should be set per sub-category rather than across the board.
 
 ## Tools
 Power BI Desktop, Power Query (M), DAX
